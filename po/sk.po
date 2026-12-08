@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.feedback\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-05 18:31+0000\n"
+"POT-Creation-Date: 2026-12-08 18:55+0000\n"
 "PO-Revision-Date: 2024-08-19 18:16+0000\n"
 "Last-Translator: JohnDumpling <john_dumpling@protonmail.com>\n"
 "Language-Team: Slovak <https://l10n.elementary.io/projects/desktop/feedback/"
@@ -27,7 +27,7 @@ msgstr "Spätná väzba"
 msgid "Send feedback for which component?"
 msgstr "Pre ktorú súčasť chcete odoslať spätnú väzbu?"
 
-#: src/MainWindow.vala:34
+#: src/MainWindow.vala:27
 msgid ""
 "Select an item from the list to send feedback or report a problem from your "
 "web browser."
@@ -35,15 +35,15 @@ msgstr ""
 "Vyberte položku zo zoznamu a odošlite spätnú väzbu alebo nahláste problém "
 "prostredníctvom vášho webového prehliadača."
 
-#: src/MainWindow.vala:43
+#: src/MainWindow.vala:33
 msgid "Search"
 msgstr "Vyhľadávanie"
 
-#: src/MainWindow.vala:59 src/MainWindow.vala:61
+#: src/MainWindow.vala:49 src/MainWindow.vala:51
 msgid "Categories"
 msgstr "Kategórie"
 
-#: src/MainWindow.vala:85
+#: src/MainWindow.vala:75
 msgid ""
 "Change search terms to the name of an installed app, panel indicator, system "
 "settings page, or desktop component."
@@ -51,44 +51,44 @@ msgstr ""
 "Upravte hľadaný výraz na názov nainštalovanej aplikácie, panelu indikátorov, "
 "stránky nastavení systému alebo súčasti pracovného prostredia."
 
-#: src/MainWindow.vala:165
+#: src/MainWindow.vala:153
 #, fuzzy
 #| msgid "Desktop Components"
 msgid "Components"
 msgstr "Súčasti pracovného prostredia"
 
-#: src/MainWindow.vala:177
+#: src/MainWindow.vala:165
 msgid "Cancel"
 msgstr "Zrušiť"
 
-#: src/MainWindow.vala:181
+#: src/MainWindow.vala:169
 msgid "Send Feedback…"
 msgstr "Odoslať spätnú väzbu…"
 
-#: src/MainWindow.vala:263
+#: src/MainWindow.vala:250
 #, c-format
 msgid "No results found for “%s”"
 msgstr "Žiadne výsledky pre „%s“"
 
-#: src/MainWindow.vala:264
+#: src/MainWindow.vala:251
 #, fuzzy
 #| msgid "Search"
 msgid "Search Results"
 msgstr "Vyhľadávanie"
 
-#: src/MainWindow.vala:416
+#: src/MainWindow.vala:403
 msgid "Panel Indicators"
 msgstr "Indikátory v paneli"
 
-#: src/MainWindow.vala:418
+#: src/MainWindow.vala:405
 msgid "System Settings"
 msgstr "Nastavenia systému"
 
-#: src/MainWindow.vala:420
+#: src/MainWindow.vala:407
 msgid "Desktop Components"
 msgstr "Súčasti pracovného prostredia"
 
-#: src/MainWindow.vala:422
+#: src/MainWindow.vala:409
 msgid "Default Apps"
 msgstr "Predvolené aplikácie"
 

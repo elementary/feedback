@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.feedback\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-05 18:31+0000\n"
+"POT-Creation-Date: 2026-12-08 18:55+0000\n"
 "PO-Revision-Date: 2020-02-15 20:08+0000\n"
 "Last-Translator: Marko <marko.dolar@gmail.com>\n"
 "Language-Team: Slovenian <https://l10n.elementary.io/projects/desktop/"
@@ -28,7 +28,7 @@ msgstr "Povratne informacije"
 msgid "Send feedback for which component?"
 msgstr ""
 
-#: src/MainWindow.vala:34
+#: src/MainWindow.vala:27
 #, fuzzy
 #| msgid ""
 #| "Select a component from the list to report a problem from your web "
@@ -40,58 +40,58 @@ msgstr ""
 "Izberite komponento iz seznama, da obvestite o problemu iz vašega spletnega "
 "brskalnika."
 
-#: src/MainWindow.vala:43
+#: src/MainWindow.vala:33
 msgid "Search"
 msgstr ""
 
-#: src/MainWindow.vala:59 src/MainWindow.vala:61
+#: src/MainWindow.vala:49 src/MainWindow.vala:51
 msgid "Categories"
 msgstr "Kategorije"
 
-#: src/MainWindow.vala:85
+#: src/MainWindow.vala:75
 msgid ""
 "Change search terms to the name of an installed app, panel indicator, system "
 "settings page, or desktop component."
 msgstr ""
 
-#: src/MainWindow.vala:165
+#: src/MainWindow.vala:153
 #, fuzzy
 #| msgid "Desktop Components"
 msgid "Components"
 msgstr "Namizne komponente"
 
-#: src/MainWindow.vala:177
+#: src/MainWindow.vala:165
 msgid "Cancel"
 msgstr "Prekliči"
 
-#: src/MainWindow.vala:181
+#: src/MainWindow.vala:169
 #, fuzzy
 #| msgid "Feedback"
 msgid "Send Feedback…"
 msgstr "Povratne informacije"
 
-#: src/MainWindow.vala:263
+#: src/MainWindow.vala:250
 #, c-format
 msgid "No results found for “%s”"
 msgstr ""
 
-#: src/MainWindow.vala:264
+#: src/MainWindow.vala:251
 msgid "Search Results"
 msgstr ""
 
-#: src/MainWindow.vala:416
+#: src/MainWindow.vala:403
 msgid "Panel Indicators"
 msgstr "Indikatorji v zgornji vrstici"
 
-#: src/MainWindow.vala:418
+#: src/MainWindow.vala:405
 msgid "System Settings"
 msgstr "Sistemske nastavitve"
 
-#: src/MainWindow.vala:420
+#: src/MainWindow.vala:407
 msgid "Desktop Components"
 msgstr "Namizne komponente"
 
-#: src/MainWindow.vala:422
+#: src/MainWindow.vala:409
 msgid "Default Apps"
 msgstr "Privzete aplikacije"
 

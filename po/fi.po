@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.feedback\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-05 18:31+0000\n"
+"POT-Creation-Date: 2026-12-08 18:55+0000\n"
 "PO-Revision-Date: 2026-03-22 14:55+0000\n"
 "Last-Translator: Jiri Grönroos <jiri.gronroos@iki.fi>\n"
 "Language-Team: Finnish <https://l10n.elementaryos.org/projects/desktop/"
@@ -27,7 +27,7 @@ msgstr "Palaute"
 msgid "Send feedback for which component?"
 msgstr "Mihin osaan liittyen haluat lähettää palautetta?"
 
-#: src/MainWindow.vala:34
+#: src/MainWindow.vala:27
 msgid ""
 "Select an item from the list to send feedback or report a problem from your "
 "web browser."
@@ -35,15 +35,15 @@ msgstr ""
 "Valitse luettelosta se osa, josta haluat antaa palautetta. Voit myös tehdä "
 "vikailmoituksen selaimessa."
 
-#: src/MainWindow.vala:43
+#: src/MainWindow.vala:33
 msgid "Search"
 msgstr "Haku"
 
-#: src/MainWindow.vala:59 src/MainWindow.vala:61
+#: src/MainWindow.vala:49 src/MainWindow.vala:51
 msgid "Categories"
 msgstr "Luokat"
 
-#: src/MainWindow.vala:85
+#: src/MainWindow.vala:75
 msgid ""
 "Change search terms to the name of an installed app, panel indicator, system "
 "settings page, or desktop component."
@@ -51,40 +51,40 @@ msgstr ""
 "Vaihda hakuehdot asennetun sovelluksen, paneeli-ilmaisimen, "
 "järjestelmäasetussivun tai työpöytäkomponentin nimeen."
 
-#: src/MainWindow.vala:165
+#: src/MainWindow.vala:153
 msgid "Components"
 msgstr "Komponentit"
 
-#: src/MainWindow.vala:177
+#: src/MainWindow.vala:165
 msgid "Cancel"
 msgstr "Peru"
 
-#: src/MainWindow.vala:181
+#: src/MainWindow.vala:169
 msgid "Send Feedback…"
 msgstr "Lähetä palautetta…"
 
-#: src/MainWindow.vala:263
+#: src/MainWindow.vala:250
 #, c-format
 msgid "No results found for “%s”"
 msgstr "Ei tuloksia hakuehdoilla “%s”"
 
-#: src/MainWindow.vala:264
+#: src/MainWindow.vala:251
 msgid "Search Results"
 msgstr "Hakutulokset"
 
-#: src/MainWindow.vala:416
+#: src/MainWindow.vala:403
 msgid "Panel Indicators"
 msgstr "Paneelin ilmaisimet"
 
-#: src/MainWindow.vala:418
+#: src/MainWindow.vala:405
 msgid "System Settings"
 msgstr "Järjestelmän asetukset"
 
-#: src/MainWindow.vala:420
+#: src/MainWindow.vala:407
 msgid "Desktop Components"
 msgstr "Työpöytäkomponentit"
 
-#: src/MainWindow.vala:422
+#: src/MainWindow.vala:409
 msgid "Default Apps"
 msgstr "Oletussovellukset"
 

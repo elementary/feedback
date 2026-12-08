@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.feedback\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-05 18:31+0000\n"
+"POT-Creation-Date: 2026-12-08 18:55+0000\n"
 "PO-Revision-Date: 2026-11-06 14:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/desktop/"
@@ -27,22 +27,22 @@ msgstr "Հետադարձ կապ"
 msgid "Send feedback for which component?"
 msgstr "Ո՞ր բաղադրիչի համար թողնել կարծիք։"
 
-#: src/MainWindow.vala:34
+#: src/MainWindow.vala:27
 msgid ""
 "Select an item from the list to send feedback or report a problem from your "
 "web browser."
 msgstr ""
 "Ընտրեք ցանկից տարր՝ Ձեր դիտարկչից կարծիք թողնելու կամ խնդիր հաղորդելու համար։"
 
-#: src/MainWindow.vala:43
+#: src/MainWindow.vala:33
 msgid "Search"
 msgstr "Որոնել"
 
-#: src/MainWindow.vala:59 src/MainWindow.vala:61
+#: src/MainWindow.vala:49 src/MainWindow.vala:51
 msgid "Categories"
 msgstr "Կատեգորիաներ"
 
-#: src/MainWindow.vala:85
+#: src/MainWindow.vala:75
 msgid ""
 "Change search terms to the name of an installed app, panel indicator, system "
 "settings page, or desktop component."
@@ -50,39 +50,39 @@ msgstr ""
 "Փոխեք որոնման բառը տեղադրված հավելվածի, վահանակի ցուցիչի, համակարգի "
 "կարգավորումների էջի կամ աշխատասեղանի բաղադրիչի անվանմամբ։"
 
-#: src/MainWindow.vala:165
+#: src/MainWindow.vala:153
 msgid "Components"
 msgstr "Բաղադրիչներ"
 
-#: src/MainWindow.vala:177
+#: src/MainWindow.vala:165
 msgid "Cancel"
 msgstr "Չեղարկել"
 
-#: src/MainWindow.vala:181
+#: src/MainWindow.vala:169
 msgid "Send Feedback…"
 msgstr "Թողնել կարծիք…"
 
-#: src/MainWindow.vala:263
+#: src/MainWindow.vala:250
 #, c-format
 msgid "No results found for “%s”"
 msgstr "«%s»-ի համար արդյունքներ չեն գտնվել"
 
-#: src/MainWindow.vala:264
+#: src/MainWindow.vala:251
 msgid "Search Results"
 msgstr "Որոնման արդյունքներ"
 
-#: src/MainWindow.vala:416
+#: src/MainWindow.vala:403
 msgid "Panel Indicators"
 msgstr "Վահանակի ցուցիչներ"
 
-#: src/MainWindow.vala:418
+#: src/MainWindow.vala:405
 msgid "System Settings"
 msgstr "Համակարգի կարգավորումներ"
 
-#: src/MainWindow.vala:420
+#: src/MainWindow.vala:407
 msgid "Desktop Components"
 msgstr "Աշխատասեղանի բաղադրիչներ"
 
-#: src/MainWindow.vala:422
+#: src/MainWindow.vala:409
 msgid "Default Apps"
 msgstr "Լռելյայն հավելվածներ"

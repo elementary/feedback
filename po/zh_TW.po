@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.feedback\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-05 18:31+0000\n"
+"POT-Creation-Date: 2026-12-08 18:55+0000\n"
 "PO-Revision-Date: 2025-11-30 19:55+0000\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
@@ -27,61 +27,61 @@ msgstr "回饋"
 msgid "Send feedback for which component?"
 msgstr "要傳送哪個部件的回饋？"
 
-#: src/MainWindow.vala:34
+#: src/MainWindow.vala:27
 msgid ""
 "Select an item from the list to send feedback or report a problem from your "
 "web browser."
 msgstr "從列表中選擇要傳送回饋的項目，或是從您的網頁瀏覽器中回報問題。"
 
-#: src/MainWindow.vala:43
+#: src/MainWindow.vala:33
 msgid "Search"
 msgstr "搜尋"
 
-#: src/MainWindow.vala:59 src/MainWindow.vala:61
+#: src/MainWindow.vala:49 src/MainWindow.vala:51
 msgid "Categories"
 msgstr "分類"
 
-#: src/MainWindow.vala:85
+#: src/MainWindow.vala:75
 msgid ""
 "Change search terms to the name of an installed app, panel indicator, system "
 "settings page, or desktop component."
 msgstr ""
 "將搜尋字串改為已安裝的應用程式、面板指示器、系統設定頁面或桌面部件的名稱。"
 
-#: src/MainWindow.vala:165
+#: src/MainWindow.vala:153
 msgid "Components"
 msgstr "部件"
 
-#: src/MainWindow.vala:177
+#: src/MainWindow.vala:165
 msgid "Cancel"
 msgstr "取消"
 
-#: src/MainWindow.vala:181
+#: src/MainWindow.vala:169
 msgid "Send Feedback…"
 msgstr "傳送回饋…"
 
-#: src/MainWindow.vala:263
+#: src/MainWindow.vala:250
 #, c-format
 msgid "No results found for “%s”"
 msgstr "找不到「%s」的結果"
 
-#: src/MainWindow.vala:264
+#: src/MainWindow.vala:251
 msgid "Search Results"
 msgstr "搜尋結果"
 
-#: src/MainWindow.vala:416
+#: src/MainWindow.vala:403
 msgid "Panel Indicators"
 msgstr "面板指示器"
 
-#: src/MainWindow.vala:418
+#: src/MainWindow.vala:405
 msgid "System Settings"
 msgstr "系統設定值"
 
-#: src/MainWindow.vala:420
+#: src/MainWindow.vala:407
 msgid "Desktop Components"
 msgstr "桌面部件"
 
-#: src/MainWindow.vala:422
+#: src/MainWindow.vala:409
 msgid "Default Apps"
 msgstr "預設應用程式"
 

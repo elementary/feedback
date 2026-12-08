@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.elementary.feedback\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-05 18:31+0000\n"
+"POT-Creation-Date: 2026-12-08 18:55+0000\n"
 "PO-Revision-Date: 2023-10-05 22:08+0000\n"
 "Last-Translator: Uwe S <saabisto@gmx.de>\n"
 "Language-Team: German <https://l10n.elementary.io/projects/desktop/feedback/"
@@ -27,7 +27,7 @@ msgstr "Rückmeldungen/Feedback"
 msgid "Send feedback for which component?"
 msgstr "Zu welcher Komponente möchten Sie eine Rückmeldung geben?"
 
-#: src/MainWindow.vala:34
+#: src/MainWindow.vala:27
 msgid ""
 "Select an item from the list to send feedback or report a problem from your "
 "web browser."
@@ -35,15 +35,15 @@ msgstr ""
 "Wählen Sie einen Eintrag aus der Liste aus, um mittels Ihres Webbrowsers "
 "eine Rückmeldung zu liefern oder ein Problem zu melden."
 
-#: src/MainWindow.vala:43
+#: src/MainWindow.vala:33
 msgid "Search"
 msgstr "Suchen"
 
-#: src/MainWindow.vala:59 src/MainWindow.vala:61
+#: src/MainWindow.vala:49 src/MainWindow.vala:51
 msgid "Categories"
 msgstr "Kategorien"
 
-#: src/MainWindow.vala:85
+#: src/MainWindow.vala:75
 msgid ""
 "Change search terms to the name of an installed app, panel indicator, system "
 "settings page, or desktop component."
@@ -52,44 +52,44 @@ msgstr ""
 "Leistenindikators, einer Systemeinstellungsseite oder einer "
 "Arbeitsumgebungskomponente verwenden."
 
-#: src/MainWindow.vala:165
+#: src/MainWindow.vala:153
 #, fuzzy
 #| msgid "Desktop Components"
 msgid "Components"
 msgstr "Bestandteile der Arbeitsumgebung"
 
-#: src/MainWindow.vala:177
+#: src/MainWindow.vala:165
 msgid "Cancel"
 msgstr "Abbrechen"
 
-#: src/MainWindow.vala:181
+#: src/MainWindow.vala:169
 msgid "Send Feedback…"
 msgstr "Rückmeldung senden …"
 
-#: src/MainWindow.vala:263
+#: src/MainWindow.vala:250
 #, c-format
 msgid "No results found for “%s”"
 msgstr "Keine Ergebnisse für »%s« gefunden"
 
-#: src/MainWindow.vala:264
+#: src/MainWindow.vala:251
 #, fuzzy
 #| msgid "Search"
 msgid "Search Results"
 msgstr "Suchen"
 
-#: src/MainWindow.vala:416
+#: src/MainWindow.vala:403
 msgid "Panel Indicators"
 msgstr "Leistenindikatoren"
 
-#: src/MainWindow.vala:418
+#: src/MainWindow.vala:405
 msgid "System Settings"
 msgstr "Systemeinstellungen"
 
-#: src/MainWindow.vala:420
+#: src/MainWindow.vala:407
 msgid "Desktop Components"
 msgstr "Bestandteile der Arbeitsumgebung"
 
-#: src/MainWindow.vala:422
+#: src/MainWindow.vala:409
 msgid "Default Apps"
 msgstr "Standardanwendungen"
 
