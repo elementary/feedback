@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-05 18:31+0000\n"
+"POT-Creation-Date: 2026-12-08 18:55+0000\n"
 "PO-Revision-Date: 2025-12-04 09:55+0000\n"
 "Last-Translator: lenify <lenify@tutanota.com>\n"
 "Language-Team: Belarusian <https://l10n.elementaryos.org/projects/desktop/"
@@ -20,7 +20,7 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 5.11.4\n"
 
-#: data/feedback.metainfo.xml.in:10 data/feedback.desktop.in:6
+#: data/feedback.metainfo.xml.in:10 data/feedback.desktop.in:5
 msgid "Feedback"
 msgstr "Зваротная сувязь"
 
@@ -48,70 +48,75 @@ msgstr "Выбар са спіса са значкамі"
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/feedback.metainfo.xml.in:63 data/feedback.metainfo.xml.in:76
-#: data/feedback.metainfo.xml.in:86 data/feedback.metainfo.xml.in:95
-#: data/feedback.metainfo.xml.in:108 data/feedback.metainfo.xml.in:122
-#: data/feedback.metainfo.xml.in:148
+#: data/feedback.metainfo.xml.in:63 data/feedback.metainfo.xml.in:73
+#: data/feedback.metainfo.xml.in:86 data/feedback.metainfo.xml.in:96
+#: data/feedback.metainfo.xml.in:105 data/feedback.metainfo.xml.in:118
+#: data/feedback.metainfo.xml.in:132 data/feedback.metainfo.xml.in:158
 msgid "Improvements:"
 msgstr "Паляпшэнні:"
 
 #: data/feedback.metainfo.xml.in:65
-msgid "Improved screen reader accessibility"
+msgid "Show Fonts and Document Viewer"
 msgstr ""
 
-#: data/feedback.metainfo.xml.in:66 data/feedback.metainfo.xml.in:79
-#: data/feedback.metainfo.xml.in:88 data/feedback.metainfo.xml.in:98
-#: data/feedback.metainfo.xml.in:111 data/feedback.metainfo.xml.in:127
-#: data/feedback.metainfo.xml.in:141 data/feedback.metainfo.xml.in:155
+#: data/feedback.metainfo.xml.in:66 data/feedback.metainfo.xml.in:76
+#: data/feedback.metainfo.xml.in:89 data/feedback.metainfo.xml.in:98
+#: data/feedback.metainfo.xml.in:108 data/feedback.metainfo.xml.in:121
+#: data/feedback.metainfo.xml.in:137 data/feedback.metainfo.xml.in:151
+#: data/feedback.metainfo.xml.in:165
 msgid "Updated translations"
 msgstr "Абноўлены пераклады"
 
-#: data/feedback.metainfo.xml.in:78
+#: data/feedback.metainfo.xml.in:75
+msgid "Improved screen reader accessibility"
+msgstr ""
+
+#: data/feedback.metainfo.xml.in:88
 msgid "Add Maps and Monitor"
 msgstr "Даданыя Карты і Манітор"
 
-#: data/feedback.metainfo.xml.in:97
+#: data/feedback.metainfo.xml.in:107
 msgid "Fix missing help when a search has no results"
 msgstr "Выпраўлена даведка, калі рэзультатаў не выяўляецца"
 
-#: data/feedback.metainfo.xml.in:110
+#: data/feedback.metainfo.xml.in:120
 msgid "Don't include apps or addons in Desktop category"
 msgstr "Катэгорыя \"Працоўны стол\" цяпер не ўключае праграмы і дапаўненні"
 
-#: data/feedback.metainfo.xml.in:124
+#: data/feedback.metainfo.xml.in:134
 msgid "Launch instantly"
 msgstr "Імгненны запуск"
 
-#: data/feedback.metainfo.xml.in:125
+#: data/feedback.metainfo.xml.in:135
 msgid "Improved keyboard navigation and add double-click launch"
 msgstr "Паляпшэнні да навігацыі з клавіятуры і запуску падвойным націскам"
 
-#: data/feedback.metainfo.xml.in:126
+#: data/feedback.metainfo.xml.in:136
 msgid "Improve responsiveness for small displays"
 msgstr "Паляпшэнні адаптыўнасці для невялікіх экранаў"
 
-#: data/feedback.metainfo.xml.in:138 data/feedback.metainfo.xml.in:153
+#: data/feedback.metainfo.xml.in:148 data/feedback.metainfo.xml.in:163
 msgid "Minor updates:"
 msgstr "Нязначныя абнаўленні:"
 
-#: data/feedback.metainfo.xml.in:140
+#: data/feedback.metainfo.xml.in:150
 msgid "Make sure we fetch all addons for System Settings and the Panel"
 msgstr ""
 "Паляпшэнне праверкі і атрымання ўсіх дапаўненняў для панэлі і налад сістэмы"
 
-#: data/feedback.metainfo.xml.in:150
+#: data/feedback.metainfo.xml.in:160
 msgid "Avoid focus stealing prevention when opening a web browser"
 msgstr "Выпраўленне папярэджання страты фокуса пры адкрыцці браўзера"
 
-#: data/feedback.metainfo.xml.in:151
+#: data/feedback.metainfo.xml.in:161
 msgid "Show more entries under Desktop Components"
 msgstr ""
 "Паказ большай колькасці элементаў катэгорыі \"Кампаненты працоўнага стала\""
 
-#: data/feedback.desktop.in:7
+#: data/feedback.desktop.in:6
 msgid "Report a problem"
 msgstr "Паведаміць аб праблеме"
 
-#: data/feedback.desktop.in:9
+#: data/feedback.desktop.in:8
 msgid "bug;issue;report;"
 msgstr "хіба;памылка;баг;справаздача;bug;issue;report;"

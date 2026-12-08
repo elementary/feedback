@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-05 18:31+0000\n"
+"POT-Creation-Date: 2026-12-08 18:55+0000\n"
 "PO-Revision-Date: 2026-09-18 04:09+0000\n"
 "Last-Translator: Ihor Hordiichuk <igor_ck@outlook.com>\n"
 "Language-Team: Ukrainian <https://l10n.elementaryos.org/projects/desktop/"
@@ -20,7 +20,7 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 2026.5\n"
 
-#: data/feedback.metainfo.xml.in:10 data/feedback.desktop.in:6
+#: data/feedback.metainfo.xml.in:10 data/feedback.desktop.in:5
 msgid "Feedback"
 msgstr "Відгук"
 
@@ -48,72 +48,77 @@ msgstr "Вибирайте зі списку з піктограмами"
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/feedback.metainfo.xml.in:63 data/feedback.metainfo.xml.in:76
-#: data/feedback.metainfo.xml.in:86 data/feedback.metainfo.xml.in:95
-#: data/feedback.metainfo.xml.in:108 data/feedback.metainfo.xml.in:122
-#: data/feedback.metainfo.xml.in:148
+#: data/feedback.metainfo.xml.in:63 data/feedback.metainfo.xml.in:73
+#: data/feedback.metainfo.xml.in:86 data/feedback.metainfo.xml.in:96
+#: data/feedback.metainfo.xml.in:105 data/feedback.metainfo.xml.in:118
+#: data/feedback.metainfo.xml.in:132 data/feedback.metainfo.xml.in:158
 msgid "Improvements:"
 msgstr "Удосконалення:"
 
 #: data/feedback.metainfo.xml.in:65
-msgid "Improved screen reader accessibility"
-msgstr "Удосконалена доступність для зчитувачів екрана"
+msgid "Show Fonts and Document Viewer"
+msgstr ""
 
-#: data/feedback.metainfo.xml.in:66 data/feedback.metainfo.xml.in:79
-#: data/feedback.metainfo.xml.in:88 data/feedback.metainfo.xml.in:98
-#: data/feedback.metainfo.xml.in:111 data/feedback.metainfo.xml.in:127
-#: data/feedback.metainfo.xml.in:141 data/feedback.metainfo.xml.in:155
+#: data/feedback.metainfo.xml.in:66 data/feedback.metainfo.xml.in:76
+#: data/feedback.metainfo.xml.in:89 data/feedback.metainfo.xml.in:98
+#: data/feedback.metainfo.xml.in:108 data/feedback.metainfo.xml.in:121
+#: data/feedback.metainfo.xml.in:137 data/feedback.metainfo.xml.in:151
+#: data/feedback.metainfo.xml.in:165
 msgid "Updated translations"
 msgstr "Оновлені переклади"
 
-#: data/feedback.metainfo.xml.in:78
+#: data/feedback.metainfo.xml.in:75
+msgid "Improved screen reader accessibility"
+msgstr "Удосконалена доступність для зчитувачів екрана"
+
+#: data/feedback.metainfo.xml.in:88
 msgid "Add Maps and Monitor"
 msgstr "Додано Мапи й Монітор"
 
-#: data/feedback.metainfo.xml.in:97
+#: data/feedback.metainfo.xml.in:107
 msgid "Fix missing help when a search has no results"
 msgstr "Виправлено відсутність довідки, коли пошук не дає результатів"
 
-#: data/feedback.metainfo.xml.in:110
+#: data/feedback.metainfo.xml.in:120
 msgid "Don't include apps or addons in Desktop category"
 msgstr "Застосунки та додатки не включаються до категорії Стільниця"
 
-#: data/feedback.metainfo.xml.in:124
+#: data/feedback.metainfo.xml.in:134
 msgid "Launch instantly"
 msgstr "Миттєвий запуск"
 
-#: data/feedback.metainfo.xml.in:125
+#: data/feedback.metainfo.xml.in:135
 msgid "Improved keyboard navigation and add double-click launch"
 msgstr ""
 "Поліпшено навігацію за допомогою клавіатури та додано запуск подвійним "
 "клацанням миші"
 
-#: data/feedback.metainfo.xml.in:126
+#: data/feedback.metainfo.xml.in:136
 msgid "Improve responsiveness for small displays"
 msgstr "Поліпшення адаптивності для невеликих дисплеїв"
 
-#: data/feedback.metainfo.xml.in:138 data/feedback.metainfo.xml.in:153
+#: data/feedback.metainfo.xml.in:148 data/feedback.metainfo.xml.in:163
 msgid "Minor updates:"
 msgstr "Незначні оновлення:"
 
-#: data/feedback.metainfo.xml.in:140
+#: data/feedback.metainfo.xml.in:150
 msgid "Make sure we fetch all addons for System Settings and the Panel"
 msgstr ""
 "Перевірка того, що ми витягли всі додатки для Системних налаштувань і Панелі"
 
-#: data/feedback.metainfo.xml.in:150
+#: data/feedback.metainfo.xml.in:160
 msgid "Avoid focus stealing prevention when opening a web browser"
 msgstr "Уникання запобіганню перенесення фокусу під час відкриття переглядача"
 
-#: data/feedback.metainfo.xml.in:151
+#: data/feedback.metainfo.xml.in:161
 msgid "Show more entries under Desktop Components"
 msgstr "Показ більшої кількості записів під компонентами настільних ПК"
 
-#: data/feedback.desktop.in:7
+#: data/feedback.desktop.in:6
 msgid "Report a problem"
 msgstr "Повідомити про проблему"
 
-#: data/feedback.desktop.in:9
+#: data/feedback.desktop.in:8
 msgid "bug;issue;report;"
 msgstr "вада;баг;звіт;bug;issue;report;"
 
