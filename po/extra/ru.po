@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-08 18:55+0000\n"
-"PO-Revision-Date: 2026-02-08 07:55+0000\n"
+"PO-Revision-Date: 2026-12-09 20:04+0000\n"
 "Last-Translator: кубик круглый <megarainbow29@gmail.com>\n"
 "Language-Team: Russian <https://l10n.elementaryos.org/projects/desktop/"
 "feedback-extra/ru/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.11.4\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/feedback.metainfo.xml.in:10 data/feedback.desktop.in:5
 msgid "Feedback"
@@ -57,7 +57,7 @@ msgstr "Улучшения:"
 
 #: data/feedback.metainfo.xml.in:65
 msgid "Show Fonts and Document Viewer"
-msgstr ""
+msgstr "«Шрифты» и «Просмотр документов» теперь есть в списке"
 
 #: data/feedback.metainfo.xml.in:66 data/feedback.metainfo.xml.in:76
 #: data/feedback.metainfo.xml.in:89 data/feedback.metainfo.xml.in:98
