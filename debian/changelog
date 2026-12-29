@@ -2,13 +2,13 @@ io.elementary.feedback (8.1.1) noble; urgency=medium
 
   * Release 8.1.1 (#135)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 05 Feb 2026 20:15:48 +0000
+ -- elementary <builds@elementary.io>  Thu, 05 Feb 2026 20:15:48 +0000
 
 io.elementary.feedback (8.1.0) noble; urgency=medium
 
   * Release 8.1.0 (#122)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 18 Nov 2025 17:34:11 +0000
+ -- elementary <builds@elementary.io>  Tue, 18 Nov 2025 17:34:11 +0000
 
 io.elementary.feedback (8.0.1) noble; urgency=medium
 
@@ -42,7 +42,7 @@ io.elementary.feedback (6.1.2) bionic; urgency=medium
   * Fetch all addons for settings and panel (#23)
   * Remove Flatpak (#69)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 06 Dec 2022 16:32:37 +0000
+ -- elementary <builds@elementary.io>  Tue, 06 Dec 2022 16:32:37 +0000
 
 io.elementary.feedback (6.1.1) bionic; urgency=medium
 
@@ -58,7 +58,7 @@ io.elementary.feedback (6.1.1) bionic; urgency=medium
   * MainWindow: use extra_data_location functions
   * l10n: Correctly setup the locales (#48)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 26 May 2022 16:46:51 +0000
+ -- elementary <builds@elementary.io>  Thu, 26 May 2022 16:46:51 +0000
 
 io.elementary.feedback (6.1.0) bionic; urgency=medium
 
@@ -68,7 +68,7 @@ io.elementary.feedback (6.1.0) bionic; urgency=medium
   * Update translation template
   * Add missing entries for Odin (#45)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 28 Jul 2021 17:59:28 +0000
+ -- elementary <builds@elementary.io>  Wed, 28 Jul 2021 17:59:28 +0000
 
 io.elementary.feedback (6.0.0) bionic; urgency=medium
 
@@ -100,7 +100,7 @@ io.elementary.feedback (6.0.0) bionic; urgency=medium
   * MainWindow: Fix double space
   * Delete CODE_OF_CONDUCT.md
 
- -- elementary, Inc. <builds@elementary.io>  Fri, 16 Jul 2021 00:14:24 +0000
+ -- elementary <builds@elementary.io>  Fri, 16 Jul 2021 00:14:24 +0000
 
 io.elementary.feedback (1.0.0) bionic; urgency=medium
 
